@@ -1,0 +1,233 @@
+.level-screen {
+  position: relative;
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  padding: 24px;
+  box-sizing: border-box;
+}
+
+.level-screen__background {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 0;
+}
+
+.level_lost{
+  position: relative;
+  bottom: 105%;
+  color: #672719;
+}
+
+.level-screen__board-wrap {
+  position: relative;
+  z-index: 1;
+  width: min(1100px, 100%);
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: start;
+  gap: 20px;
+}
+
+.level-screen__board {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1037 / 691;
+}
+
+.level-screen__wood-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  user-select: none;
+  pointer-events: none;
+}
+
+.level-screen__content {
+  position: absolute;
+  inset: 0;
+  padding: 42px 56px 42px 56px;
+}
+
+.level-screen__title {
+  margin: 0;
+  text-align: center;
+  color: #fff;
+  font-size: clamp(2rem, 5vw, 4.5rem);
+  font-weight: 900;
+  line-height: 1;
+  font-family: "Luckiest Guy", cursive;
+  font-size: 80px;
+  text-shadow:
+    4px 4px 0 #000000,
+    0 0 1px #000000;
+}
+
+.level-screen__hearts {
+  position: absolute;
+  top: 48px;
+  right: 25px;
+  display: flex;
+  
+}
+
+.level-screen__heart {
+  width: 36px;
+  height: 36px;
+  object-fit: contain;
+}
+
+.level-screen__main-row {
+  margin-top: 34px;
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 28px;
+  align-items: center;
+}
+
+.level-screen__layout-panel {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.level-screen__layout-image {
+  width: 100%;
+  max-width: 420px;
+  height: auto;
+  object-fit: contain;
+  display: block;
+}
+
+.level-screen__right-panel {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 22px;
+}
+
+.level-screen__timer-shell {
+  position: relative;
+  width: min(100%, 250px);
+  aspect-ratio: 1 / 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.level-screen__seconds-display {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.level-screen__timeline-vector {
+  position: absolute;
+  inset: -1%;
+  width: 102%;
+  height: 102%;
+  object-fit: contain;
+  transform-origin: center center;
+}
+
+/* .level-screen__timeline-vector--running {
+  animation-name: level-timer-spin;
+  animation-timing-function: linear;
+  animation-fill-mode: forwards;
+}
+
+@keyframes level-timer-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+} */
+
+.level-screen__timeline-vector {
+  position: absolute;
+  inset: -4%;
+  width: 108%;
+  height: 108%;
+  pointer-events: none;
+}
+
+.level-screen__timer-text {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  color: #512d23;
+  margin-top: 6px;
+}
+
+.level-screen__seconds-number {
+  font-size: clamp(3rem, 5vw, 5rem);
+  font-weight: 900;
+  line-height: 0.95;
+}
+
+.level-screen__seconds-label {
+  font-size: clamp(1rem, 1.4vw, 1.5rem);
+  font-weight: 800;
+  line-height: 1;
+}
+
+.level-screen__actions {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding-top: 22px;
+}
+
+@media (max-width: 900px) {
+  .level-screen__content {
+    padding: 34px 34px 34px 34px;
+  }
+
+  .level-screen__main-row {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .level-screen__layout-image {
+    max-width: 320px;
+  }
+
+  .level-screen__timer-shell {
+    width: 220px;
+  }
+}
+
+@media (max-width: 768px) {
+  .level-screen__board-wrap {
+    grid-template-columns: 1fr;
+    justify-items: center;
+  }
+
+  .level-screen__actions {
+    flex-direction: row;
+    padding-top: 0;
+  }
+
+  .level-screen__hearts {
+    top: 38px;
+    right: 48px;
+  }
+
+  .level-screen__heart {
+    width: 28px;
+    height: 28px;
+  }
+}

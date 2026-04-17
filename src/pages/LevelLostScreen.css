@@ -1,0 +1,91 @@
+.level-lost-screen {
+  min-height: 100vh;
+  width: 100%;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  box-sizing: border-box;
+}
+
+.level-lost-screen__wrap {
+  width: min(900px, 100%);
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 18px;
+  align-items: start;
+}
+
+.level-lost-screen__board {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 640 / 406;
+}
+
+.level-lost-screen__board-image {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.level-lost-screen__content {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  transform: translateY(-20px);
+}
+
+.level-lost-screen__middle {
+  transform: translateY(-20px);
+}
+.level-lost-screen__hearts {
+  display: flex;
+  gap: 8px;
+  
+}
+
+.level-lost-screen__hearts img {
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+}
+
+.level-lost-screen__message {
+  margin: 16px 0 16px;
+  text-align: center;
+  color: #5b2d21;
+  font-weight: bolder;
+  line-height: 1.45;
+    font-family: "Nunito", sans-serif;
+  font-size: clamp(0.95rem, 1.5vw, 1.3rem);
+}
+
+.level-lost-screen__level-name {
+  margin-top: 10px;
+  font-weight: 800;
+  color: #5b2d21;
+}
+
+.level-lost-screen__actions {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+@media (max-width: 768px) {
+  .level-lost-screen__wrap {
+    grid-template-columns: 1fr;
+    justify-items: center;
+  }
+
+  .level-lost-screen__actions {
+    flex-direction: row;
+  }
+}

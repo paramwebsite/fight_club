@@ -1,0 +1,314 @@
+/* .instruction-screen {
+  position: relative;
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  padding: 24px;
+  box-sizing: border-box;
+}
+
+.instruction-screen__background {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 0;
+}
+
+.instruction-screen__board-wrap {
+  position: relative;
+  z-index: 1;
+  width: min(1100px, 100%);
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: start;
+  gap: 20px;
+}
+
+.instruction-screen__board {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1037 / 691;
+}
+
+.instruction-screen__wood-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  user-select: none;
+  pointer-events: none;
+}
+
+.instruction-screen__content {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: clamp(42px, 6vw, 72px);
+}
+
+.instruction-screen__title {
+  margin: 0;
+  color: #ffffff;
+  font-size: clamp(2rem, 4.1vw, 4.1rem);
+  line-height: 1;
+  letter-spacing: 0.03em;
+  font-weight: 900;
+  text-transform: uppercase;
+  font-family: "Luckiest Guy", cursive;
+  text-shadow:
+    3px 3px 0 #2f1409,
+    6px 6px 0 rgba(0, 0, 0, 0.25);
+}
+
+.instruction-screen__cards {
+  margin-top: clamp(22px, 3vw, 30px);
+  width: 78%;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.info-card {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.info-card__image {
+  width: 100%;
+  max-width: 170px;
+  height: auto;
+  object-fit: contain;
+  display: block;
+}
+
+.instruction-screen__description {
+  margin: clamp(18px, 2vw, 24px) 0 0;
+  color: #ffffff;
+  text-align: center;
+    font-family: "Nunito", sans-serif;
+  font-size: clamp(1rem, 1.6vw, 1.55rem);
+  line-height: 1.35;
+  font-weight: 800;
+  text-shadow: 2px 2px 0 rgba(73, 35, 18, 0.55);
+}
+
+.instruction-screen__actions {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding-top: 22px;
+}
+
+@media (max-width: 768px) {
+  .instruction-screen__board-wrap {
+    grid-template-columns: 1fr;
+    justify-items: center;
+  }
+
+  .instruction-screen__actions {
+    flex-direction: row;
+    padding-top: 0;
+  }
+
+  .instruction-screen__cards {
+    width: 88%;
+    gap: 14px;
+  }
+
+  .info-card__image {
+    max-width: 120px;
+  }
+}
+
+@media (max-width: 560px) {
+  .instruction-screen {
+    padding: 14px;
+  }
+
+  .instruction-screen__cards {
+    width: 92%;
+    gap: 10px;
+  }
+
+  .info-card__image {
+    max-width: 95px;
+  }
+
+  .instruction-screen__description {
+    font-size: 0.95rem;
+  }
+} */
+
+.instruction-screen {
+  min-height: 100vh;
+  width: 100%;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  padding: 24px;
+  box-sizing: border-box;
+
+  font-family: "Luckiest Guy", cursive;
+}
+
+.instruction-screen__board-wrap {
+  width: min(1100px, 100%);
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: start;
+  gap: 20px;
+}
+
+.instruction-screen__board {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1037 / 691;
+}
+
+.instruction-screen__wood-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  user-select: none;
+  pointer-events: none;
+}
+
+.instruction-screen__content {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: clamp(36px, 5vw, 56px);
+}
+
+.instruction-screen__title {
+  margin: 0;
+  color: #ffffff;
+  font-size: clamp(2.8rem, 5vw, 5.3rem);
+  line-height: 1;
+  text-transform: uppercase;
+  text-shadow:
+    5px 5px 0 #000,
+    0 0 1px #000;
+}
+
+.instruction-screen__cards {
+  margin-top: clamp(18px, 2.2vw, 26px);
+  width: 78%;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 22px;
+}
+.info-card {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.info-card__image {
+  width: 100%;
+  max-width: 180px;
+  height: auto;
+  object-fit: contain;
+  display: block;
+}
+
+.info-card__label {
+  margin-top: 8px;
+  color: #ffffff;
+  text-align: center;
+  font-family: "Luckiest Guy", cursive;
+  font-size: clamp(1.8rem, 2.6vw, 3.2rem);
+  line-height: 1;
+  text-transform: uppercase;
+  text-shadow:
+    4px 4px 0 #000,
+    0 0 1px #000;
+}
+.instruction-screen__description {
+  margin: clamp(18px, 2vw, 45px) 0 0;
+  color: #ffffff;
+  text-align: center;
+  font-family: "Nunito", sans-serif;
+  font-weight: bolder;
+  font-size: clamp(1.1rem, 1.8vw, 10rem);
+  line-height: 1.45;
+  text-shadow: 2px 2px 0 rgba(73, 35, 18, 0.55);
+}
+
+/* THIS is the main fix */
+.instruction-screen__button-wrap {
+  position: absolute;
+  left: 50%;
+     bottom: clamp(-25px, 6vw, -100px);
+  transform: translateX(-50%);
+  z-index: 2;
+}
+
+.instruction-screen__button-wrap .begin-button {
+  margin-top: 0;
+  min-width: clamp(220px, 28vw, 320px);
+  padding: 18px 40px;
+  font-family: "Nunito", sans-serif;
+  font-size: clamp(2rem, 3vw, 3rem);
+  border-radius: 30px;
+}
+
+.instruction-screen__actions {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding-top: 22px;
+}
+
+@media (max-width: 768px) {
+  .instruction-screen__board-wrap {
+    grid-template-columns: 1fr;
+    justify-items: center;
+  }
+
+  .instruction-screen__actions {
+    flex-direction: row;
+    padding-top: 0;
+  }
+
+  .instruction-screen__cards {
+    width: 88%;
+    gap: 14px;
+  }
+
+  .info-card__image {
+    max-width: 120px;
+  }
+
+  .instruction-screen__button-wrap {
+    bottom: 26px;
+  }
+
+  .instruction-screen__button-wrap .begin-button {
+    min-width: 180px;
+    font-size: 1.8rem;
+    padding: 14px 28px;
+  }
+}
