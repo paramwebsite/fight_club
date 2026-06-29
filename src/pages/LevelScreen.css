@@ -231,3 +231,51 @@
     height: 28px;
   }
 }
+
+
+
+.level-screen__layout-panel {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.level-screen__layout-frame {
+  position: relative;
+  width: 100%;
+  max-width: 420px;
+  aspect-ratio: 420 / 520; /* adjust if needed */
+}
+
+.level-screen__layout-frame-image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+  pointer-events: none;
+  user-select: none;
+}
+
+.level-screen__layout-inner {
+  position: absolute;
+
+  /* adjust these 4 values to fit exactly inside the blank paper area */
+  top: 72px;
+  left: 36px;
+  right: 36px;
+  bottom: 48px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.level-screen__layout-image {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  display: block;
+}

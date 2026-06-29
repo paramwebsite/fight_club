@@ -37,11 +37,11 @@ export default function GameOverScreen({
             />
 
             <p className="game-over-screen__message">
-              Some fun msg+ Remember to
+              Game over
               <br />
-              swap roles before heading to
+              You fought hard, but the blocks
               <br />
-              the next level
+             win the round.
             </p>
 
             <BeginButton onClick={onPlayAgain} text="Play Again" />

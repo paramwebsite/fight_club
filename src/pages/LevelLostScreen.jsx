@@ -38,15 +38,14 @@ export default function LevelLostScreen({
             />
 
             <p className="level-lost-screen__message">
-              Some fun msg+ Remember to
+            So close :
               <br />
-              swap roles before heading to
+              You cleared the level. Get ready
               <br />
-              the next level
+              for the next challenge.
             </p>
 
             <BeginButton onClick={onRetry} text="Retry Level" />
-
           </div>
         </div>
 

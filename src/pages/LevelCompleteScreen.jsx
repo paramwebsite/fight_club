@@ -108,14 +108,14 @@ export default function LevelCompleteScreen({
               lostLives={lostLives}
               className="level-complete-screen__hearts"
             />
-            <h1 className="level_complete">Level Compplete</h1>
+            <h1 className="level_complete">Level Complete</h1>
 
             <p className="level-complete-screen__message">
-              Some fun msg+ Remember to
+                Great shot!
               <br />
-              swap roles before heading to
+             You cleared the level. Get ready
               <br />
-              the next level
+              for the next challenge
             </p>
 
             <div className="level-complete-screen__button-wrap">

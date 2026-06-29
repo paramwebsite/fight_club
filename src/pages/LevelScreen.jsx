@@ -1,4 +1,3 @@
-
 // import { useEffect, useRef, useState } from "react";
 // import ActionIconButton from "../components/ActionButtom";
 // import BeginButton from "../components/BeginButton";
@@ -298,11 +297,22 @@ export default function LevelScreen({
 
             <div className="level-screen__main-row">
               <div className="level-screen__layout-panel">
-                <img
-                  src={layoutImg}
-                  alt="Layout"
-                  className="level-screen__layout-image"
-                />
+                <div className="level-screen__layout-frame">
+                  <img
+                    src={layoutImg}
+                    alt=""
+                    className="level-screen__layout-frame-image"
+                    aria-hidden="true"
+                  />
+
+                  <div className="level-screen__layout-inner">
+                    <img
+                      src={level.layoutImage}
+                      alt={`${level.title} layout`}
+                      className="level-screen__layout-image"
+                    />
+                  </div>
+                </div>
               </div>
 
               <div className="level-screen__right-panel">
@@ -321,7 +331,9 @@ export default function LevelScreen({
                   />
 
                   <div className="level-screen__timer-text">
-                    <div className="level-screen__seconds-number">{timeLeft}</div>
+                    <div className="level-screen__seconds-number">
+                      {timeLeft}
+                    </div>
                     <div className="level-screen__seconds-label">seconds</div>
                   </div>
                 </div>
